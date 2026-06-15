@@ -1,5 +1,6 @@
 public class WeatherService {
 
+    // Zadanie 5
     // Klasa WeatherService wykorzystuje obiekt implementujący interfejs
     // WeatherClient do pobierania danych pogodowych.
     // Napisz test jednostkowy, w którym wykorzystując bibliotekę Mockito,
